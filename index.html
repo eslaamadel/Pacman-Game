@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Link to Normalize.css from a CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/normalize.css@8.0.1/normalize.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Pacman</title>
+  </head>
+  <script defer src="script.js"></script>
+  <body>
+    <div class="container">
+      <div class="overlay d-none">
+        <div class="popup">
+          <span class="popup-message">Game Over!</span>
+          <button id="restart">Restart</button>
+        </div>
+      </div>
+      <h1>Pacman</h1>
+      <h3>Score: <span id="score">0</span></h3>
+      <div class="grid"></div>
+    </div>
+  </body>
+</html>

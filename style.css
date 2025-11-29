@@ -1,0 +1,100 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  width: 420px;
+  border: 2px solid black;
+}
+.grid div.square {
+  width: 15px;
+  height: 15px;
+}
+
+.pac-dot {
+  background-color: green;
+  border: 5px solid white;
+  box-sizing: border-box;
+}
+
+.wall {
+  background-color: blue;
+}
+
+.power-pellet {
+  background-color: green;
+  border-radius: 7.5px;
+}
+
+.pacman {
+  background-color: orange;
+  border-radius: 7.5px;
+}
+.pacman,
+.blinky,
+.pinky,
+.inky,
+.clyde,
+.scared-ghost {
+  border: 0;
+}
+
+.blinky {
+  background-color: red;
+}
+
+.pinky {
+  background-color: peru;
+}
+
+.inky {
+  background-color: green;
+}
+
+.clyde {
+  background-color: sienna;
+}
+
+.scared-ghost {
+  background-color: aquamarine;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.popup {
+  inset: 0;
+  padding: 10px 40px;
+  background: white;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+.win {
+  color: green;
+}
+.lose {
+  color: red;
+}
+
+.popup #restart {
+  align-self: center;
+}
+
+.d-none {
+  display: none;
+}
